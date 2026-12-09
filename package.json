@@ -1,0 +1,7 @@
+{
+  "name": "santhosh-ai-4-paid-site",
+  "private": true,
+  "version": "4.1.1",
+  "scripts": { "dev": "vercel dev" },
+  "dependencies": { "firebase-admin": "^13.0.0" }
+}

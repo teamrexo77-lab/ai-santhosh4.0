@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Billing, subscription, coupon, payment, user and audit collections are
+    // accessed only by the Vercel server using Firebase Admin SDK.
+    // Browser clients must never read or write these records directly.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

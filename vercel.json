@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "api/chat.js": { "maxDuration": 60 },
+    "api/billing.js": { "maxDuration": 30 },
+    "api/config.js": { "maxDuration": 10 }
+  },
+  "headers": [
+    {
+      "source": "/admin.html",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "same-origin" },
+        { "key": "X-Frame-Options", "value": "DENY" }
+      ]
+    }
+  ]
+}
